@@ -1,12 +1,8 @@
-# Cleared for Departure? Flight Delays and Cancellations — Great Lakes
-
 **INFO 450 — Course Project, Fall 2026**
 
-**Team:** [Team Member 1], [Team Member 2], [Team Member 3], [Team Member 4]
+**Team:** Daniel Nguyen, Ayaan Ali, Brandon Alvarado, Leah Ashebir, Deeksha Reddy Borra
 
 **Region:** Great Lakes — departures from Chicago O'Hare (ORD), Detroit (DTW), Minneapolis–St. Paul (MSP), and Cleveland (CLE), August 2025 – July 2026.
-
-An exploratory analysis of 60,000 sampled flights from the BTS Reporting Carrier On-Time Performance database, organized by the six CRISP-DM phases, plus a Streamlit app for exploring the cleaned data.
 
 ## Repository layout
 ```
