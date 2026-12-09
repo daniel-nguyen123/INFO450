@@ -10,8 +10,9 @@ CAUSES = {"CarrierDelay": "Carrier", "WeatherDelay": "Weather", "NASDelay": "Nat
 
 st.set_page_config(page_title="Great Lakes Flight Reliability", layout="wide")
 
+@st.cache_data
 def load():
-        df = pd.read_csv(Path(__file__).parent / "data" / "flights_clean.csv", parse_dates=["FlightDate"])
+    df = pd.read_csv(Path(__file__).parent / "data" / "flights_clean.csv", parse_dates=["FlightDate"])
     return df
 
 
