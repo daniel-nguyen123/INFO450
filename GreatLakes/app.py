@@ -9,8 +9,6 @@ CAUSES = {"CarrierDelay": "Carrier", "WeatherDelay": "Weather", "NASDelay": "Nat
 
 st.set_page_config(page_title="Great Lakes Flight Reliability", layout="wide")
 
-
-@st.cache_data
 def load():
     df = pd.read_csv("data/flights_clean.csv", parse_dates=["FlightDate"])
     return df
@@ -18,7 +16,7 @@ def load():
 
 df = load()
 
-st.title("✈️ Cleared for Departure? Great Lakes Flight Reliability")
+st.title("Cleared for Departure? Great Lakes Flight Reliability")
 st.write("INFO 450 · Fall 2026 · Team: " + ", ".join(TEAM))
 st.write(
     "Explore how reliably flights leave Chicago O'Hare (ORD), Detroit (DTW), Minneapolis–St. Paul (MSP), "
