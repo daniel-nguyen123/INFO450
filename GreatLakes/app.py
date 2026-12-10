@@ -2,6 +2,11 @@ from pathlib import Path
 import pandas as pd
 import altair as alt
 import streamlit as st
+import qrcode
+
+url = "https://info450-5ks2qgypu9dw8p3xbo7lvw.streamlit.app/"
+img = qrcode.make(url)
+img.save("streamlit_qr.png")
 
 TEAM = ["Daniel Nguyen", "Ayaan Ali", "Brandon Alvarado", "Leah Ashebir", "Deeksha Reddy Borra"]
 AIRPORTS = ["ORD", "DTW", "MSP", "CLE"]
